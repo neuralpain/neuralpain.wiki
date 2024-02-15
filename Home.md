@@ -1,0 +1,1 @@
+Oh damn. A wiki? Can't wait to fill this up with all my shit.
