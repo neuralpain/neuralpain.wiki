@@ -1,5 +1,6 @@
 ```
 - Devlog - - -
+
 2024-02-13 | Published | neuralpain/PowerCMD
 2024-02-08 | Updated   | neuralpain/oneclickwinrar v0.3.0
 2024-02-08 | Released  | neuralpain/qbactivator v0.21.1
@@ -41,5 +42,5 @@
 2022-07-24 | Released  | neuralpain/kalipak v1.0.0
 2022-07-22 | Published | neuralpain/kalipak
 
-// 'cause why not?
+neuralpain // 'cause why not?
 ```
