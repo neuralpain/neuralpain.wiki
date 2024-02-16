@@ -6,17 +6,21 @@ Some useful repositories with useful information, sorted alphabetically by repos
 
 ## C
 
+### onecompiler / [cheatsheets](https://github.com/onecompiler/cheatsheets)
+
+Large collection of Developer Cheat Sheets, created and maintained by the awesome developers across the globe
+
 ## D
 
 ## E
 
 ## F
 
-### [firstcontributions / first-contributions](https://github.com/firstcontributions/first-contributions)
+### firstcontributions / [first-contributions](https://github.com/firstcontributions/first-contributions)
 
 Help beginners to contribute to open source projects
 
-### [EbookFoundation / free-programming-books](https://github.com/EbookFoundation/free-programming-books)
+### EbookFoundation / [free-programming-books](https://github.com/EbookFoundation/free-programming-books)
 
 Freely available programming books
 
@@ -40,7 +44,7 @@ Freely available programming books
 
 ## P
 
-### [BornToBeRoot / PowerShell](https://github.com/BornToBeRoot/PowerShell)
+### BornToBeRoot / [PowerShell](https://github.com/BornToBeRoot/PowerShell)
 
 Collection of useful PowerShell functions, scripts, snippets and templates
 
@@ -50,7 +54,7 @@ Collection of useful PowerShell functions, scripts, snippets and templates
 
 ## S
 
-### [badges / shields](https://github.com/badges/shields)
+### badges / [shields](https://github.com/badges/shields)
 
 Concise, consistent, and legible badges in SVG and raster format
 
