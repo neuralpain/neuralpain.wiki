@@ -1,6 +1,6 @@
 Oh damn. A wiki? Can't wait to fill this up with all my shit.
 
-### Devlog
+## Devlog
 
 ```
 2024-02-13   Published   neuralpain/PowerCMD
