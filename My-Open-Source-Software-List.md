@@ -144,6 +144,10 @@ The finest Windows Optimizer
 
 ## P
 
+### mozilla / [pdf.js](https://github.com/mozilla/pdf.js)
+
+PDF Reader in JavaScript
+
 ### penpot / [penpot](https://github.com/penpot/penpot)
 
 Penpot - The Open-Source design & prototyping platform
