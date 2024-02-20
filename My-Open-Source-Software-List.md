@@ -248,6 +248,10 @@ Yarn V1 dev repo
 
 ## Z
 
+### zulip / [zulip](https://github.com/zulip/zulip)
+
+Zulip server and web application. Open-source team chat that helps teams stay productive and focused.
+
 ### google / [zx](https://github.com/google/zx)
 
 A tool for writing better scripts
