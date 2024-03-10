@@ -1,5 +1,14 @@
 Oh damn. A wiki? Can't wait to fill this up with all my shit.
 
+**Requests**
+
+I will take you up on specific scripting requests, i.e. bash, PowerShell. However, note the following:
+
+- don't expect them to be delivered quickly;
+- they will be open sourced;
+- you can ask for progress updates but don't blow up my chat;
+- the more complicated the request, the more time it will take
+
 **Devlog**
 
 ```
