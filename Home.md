@@ -12,6 +12,16 @@ I will take you up on specific scripting requests, i.e. bash, PowerShell. Howeve
 **Devlog**
 
 ```
+2024-03-09   Released    neuralpain/WinLangConfig v0.2.0
+2024-03-09   Released    neuralpain/WinLangConfig v0.1.0
+2024-03-05   Updated     neuralpain/PowerCMD v0.2.5
+2024-02-24   Released    neuralpain/qbactivator v0.21.2
+2024-02-21   Updated     neuralpain/PowerCMD v0.2.4
+2024-02-21   Updated     neuralpain/PowerCMD v0.2.3
+2024-02-19   Updated     neuralpain/PowerCMD v0.2.2
+2024-02-17   Published   neuralpain/WinLangConfig
+2024-02-17   Updated     neuralpain/PowerCMD v0.2.1
+2024-02-17   Updated     neuralpain/PowerCMD v0.2.0
 2024-02-13   Published   neuralpain/PowerCMD
 2024-02-08   Updated     neuralpain/oneclickwinrar v0.3.0
 2024-02-08   Released    neuralpain/qbactivator v0.21.1
@@ -37,6 +47,7 @@ I will take you up on specific scripting requests, i.e. bash, PowerShell. Howeve
 2023-05-02   Released    neuralpain/typeview v0.4.0
 2023-05-02   Released    neuralpain/typeview v0.3.0
 2023-05-02   Released    neuralpain/typeview v0.2.0
+2023-05-01   Released    neuralpain/typeview v0.1.0
 2023-05-01   Published   neuralpain/typeview
 2023-02-26   Released    neuralpain/qbactivator v0.19.0
 2023-01-13   Released    neuralpain/qbactivator v0.18.1
