@@ -1,1 +1,1 @@
-[Click a random link](https://github.com/neuralpain/PowerCMD) (it's not random)
+[Click a random link](https://github.com/neuralpain/WinLangConfig) (it's not random)
