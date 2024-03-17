@@ -2,7 +2,7 @@ Oh damn. A wiki? Can't wait to fill this up with all my shit.
 
 **Requests**
 
-I will take you up on specific scripting requests, i.e. bash, PowerShell. However, note the following:
+I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShell. However, note the following:
 
 - don't expect them to be delivered quickly;
 - they will be open sourced;
