@@ -12,6 +12,7 @@ I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShe
 **Devlog**
 
 ```
+2024-03-29   Released    neuralpain/WinLangConfig v0.3.0
 2024-03-09   Released    neuralpain/WinLangConfig v0.2.0
 2024-03-09   Released    neuralpain/WinLangConfig v0.1.0
 2024-03-05   Updated     neuralpain/PowerCMD v0.2.5
