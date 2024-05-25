@@ -1,12 +1,13 @@
 # Requests
 
-I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShell. However, please have patience towards development; the more complicated the request, the more time it will take to complete.
+I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShell. Go big or go home.
 
 ---
 
 ### neuralpain-dev.log
 
 ```
+2024-05-25   Released    neuralpain/qbactivator v0.23.0
 2024-05-13   Updated     neuralpain/PowerCMD v0.2.6
 2024-05-12   Released    neuralpain/qbactivator v0.22.0
 2024-03-29   Released    neuralpain/WinLangConfig v0.3.0
