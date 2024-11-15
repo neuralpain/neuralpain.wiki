@@ -1,12 +1,15 @@
-# Requests
-
-I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShell. Go big or go home.
-
 ---
 
 ### neuralpain-dev.log
 
 ```
+2024-08-13   Updated     neuralpain/oneclickwinrar v0.7.0
+2024-08-06   Updated     neuralpain/oneclickwinrar v0.6.1
+2024-08-04   Updated     neuralpain/oneclickwinrar v0.6.0
+2024-08-01   Updated     neuralpain/oneclickwinrar v0.5.0
+2024-07-17   Updated     neuralpain/oneclickwinrar v0.4.0
+2024-06-24   Released    neuralpain/qbactivator v0.24.0
+2024-06-01   Updated     neuralpain/PowerCMD v0.3.0
 2024-05-25   Released    neuralpain/qbactivator v0.23.0
 2024-05-13   Updated     neuralpain/PowerCMD v0.2.6
 2024-05-12   Released    neuralpain/qbactivator v0.22.0
@@ -22,8 +25,8 @@ I will take you up on specific scripting requests, i.e. sh/bash, batch, PowerShe
 2024-02-17   Updated     neuralpain/PowerCMD v0.2.1
 2024-02-17   Updated     neuralpain/PowerCMD v0.2.0
 2024-02-13   Published   neuralpain/PowerCMD
-2024-02-08   Updated     neuralpain/oneclickwinrar v0.3.0
 2024-02-08   Released    neuralpain/qbactivator v0.21.1
+2024-02-06   Updated     neuralpain/oneclickwinrar v0.3.0
 2024-02-06   Released    neuralpain/qbactivator v0.21.0
 
 2023-09-11   Updated     neuralpain/oneclickwinrar v0.2.5
