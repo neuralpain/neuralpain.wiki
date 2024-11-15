@@ -1,5 +1,3 @@
----
-
 ### neuralpain-dev.log
 
 ```
