@@ -1,4 +1,4 @@
-### neuralpain-dev.log
+### neuralpain-dev.log (public activity)
 
 ```
 2024-08-13   Updated     neuralpain/oneclickwinrar v0.7.0
