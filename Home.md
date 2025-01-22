@@ -1,6 +1,12 @@
 ### neuralpain-dev.log (public activity)
 
 ```
+2025-01-14   Updated     neuralpain/pigmentpedia v0.3.1
+2025-01-12   Updated     neuralpain/pigmentpedia v0.3.0
+
+2024-11-29   Published   neuralpain/pigmentpedia v0.1.0
+2024-11-29   Published   neuralpain/edgeframe v0.1.0
+2024-12-21   Updated     neuralpain/oneclickwinrar v0.8.0
 2024-08-13   Updated     neuralpain/oneclickwinrar v0.7.0
 2024-08-06   Updated     neuralpain/oneclickwinrar v0.6.1
 2024-08-04   Updated     neuralpain/oneclickwinrar v0.6.0
