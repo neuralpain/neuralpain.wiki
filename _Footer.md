@@ -1,1 +1,1 @@
-[Click a random link](https://github.com/neuralpain/oneclickwinrar) (it's not random)
+[Click a random link](https://github.com/neuralpain/pigmentpedia) (it's not random)
